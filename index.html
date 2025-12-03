@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Pelatih Futsal Pekanbaru | Tingkatkan Skillmu</title>
+    <meta name="description"
+        content="Pelatih futsal profesional di Pekanbaru. Program latihan terstruktur untuk individu dan tim. Tingkatkan performa futsal Anda sekarang.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#a3e635', // lime-400
+                            dark: '#65a30d',    // lime-600
+                            light: '#d9f99d',   // lime-200
+                        }
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Custom Gradient Text */
+        .text-gradient {
+            background: linear-gradient(to right, #a3e635, #4ade80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+        }
+
+        .floating-whatsapp .tooltip {
+            position: absolute;
+            right: 70px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(30, 41, 59, 0.95);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 10px 16px;
+            border-radius: 12px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            border: 1px solid rgba(163, 230, 53, 0.3);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .floating-whatsapp:hover .tooltip {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-white font-sans antialiased selection:bg-brand selection:text-slate-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass border-b-0">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tighter flex items-center gap-2">
+                <i class="fa-solid fa-futbol text-brand"></i>
+                <span>Futsal<span class="text-brand">Pku</span></span>
+            </a>
+            <div class="hidden md:flex items-center gap-8 font-medium text-slate-300">
+                <a href="#home" class="hover:text-brand transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-brand transition-colors">Tentang</a>
+                <a href="#services" class="hover:text-brand transition-colors">Program</a>
+                <a href="#contact"
+                    class="bg-brand text-slate-900 px-5 py-2 rounded-full font-bold hover:bg-brand-light transition-all transform hover:scale-105">
+                    Hubungi Kami
+                </a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-2xl text-slate-300 hover:text-brand">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=2831&auto=format&fit=crop"
+                alt="Futsal Court" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-slate-950/30"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div
+                class="inline-block mb-4 px-4 py-1 rounded-full border border-brand/30 bg-brand/10 text-brand text-sm font-semibold tracking-wide uppercase animate-pulse">
+                Pelatih Futsal Profesional Pekanbaru
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                Tingkatkan <span class="text-gradient">Skill Futsal</span><br>
+                Ke Level Berikutnya
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Bergabunglah dengan program latihan intensif yang dirancang khusus untuk meningkatkan teknik, fisik, dan
+                taktik bermain Anda.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/6282287301542?text=Halo,%20saya%20tertarik%20dengan%20jasa%20pelatih%20futsal"
+                    target="_blank"
+                    class="w-full md:w-auto bg-brand text-slate-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-brand-light transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(163,230,53,0.3)] flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Daftar Sekarang
+                </a>
+                <a href="#services"
+                    class="w-full md:w-auto px-8 py-4 rounded-full font-bold text-lg border border-slate-700 hover:border-brand hover:text-brand transition-all glass flex items-center justify-center gap-2">
+                    Lihat Program <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce-slow text-slate-500">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Stats / Trust Section -->
+    <section class="py-10 border-y border-slate-800 bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-1">5+</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-wider">Tahun Pengalaman</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-1">100+</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-wider">Pemain Dilatih</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-1">10+</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-wider">Tim Juara</p>
+                </div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-1">100%</h3>
+                    <p class="text-slate-400 text-sm uppercase tracking-wider">Dedikasi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-950 relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/2 relative">
+                    <div class="absolute -inset-4 bg-brand/20 rounded-2xl blur-xl"></div>
+                    <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?q=80&w=2071&auto=format&fit=crop"
+                        alt="Coach Tactical Board"
+                        class="relative rounded-2xl shadow-2xl border border-slate-800 w-full object-cover h-[400px]">
+                    <div
+                        class="absolute -bottom-6 -right-6 bg-slate-900 p-6 rounded-xl border border-slate-800 shadow-xl">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-brand/20 p-3 rounded-full text-brand">
+                                <i class="fa-solid fa-certificate text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-slate-400 text-xs uppercase">Sertifikasi</p>
+                                <p class="font-bold text-white">Lisensi Nasional</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-brand font-bold tracking-wider uppercase mb-2">Tentang Pelatih</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">Metode Latihan Modern & Efektif</h3>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Kami menyediakan jasa kepelatihan futsal di Pekanbaru dengan pendekatan modern. Tidak hanya
+                        fisik, kami membangun mentalitas juara dan pemahaman taktik yang mendalam.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand mt-1"></i>
+                            <span class="text-slate-300">Analisis performa individu yang mendetail.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand mt-1"></i>
+                            <span class="text-slate-300">Program latihan fisik spesifik futsal.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand mt-1"></i>
+                            <span class="text-slate-300">Pengembangan taktik menyerang dan bertahan.</span>
+                        </li>
+                    </ul>
+                    <a href="#contact"
+                        class="text-brand font-bold hover:text-white transition-colors flex items-center gap-2 group">
+                        Kenalan Lebih Lanjut <i
+                            class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-900 relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+            <div class="absolute top-1/4 right-0 w-96 h-96 bg-brand/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-brand font-bold tracking-wider uppercase mb-2">Program Kami</h2>
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">Pilih Paket Latihanmu</h3>
+                <p class="text-slate-400">Sesuaikan dengan kebutuhan tim atau target pribadi Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="glass-card p-8 rounded-2xl hover:border-brand/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center text-brand text-2xl mb-6 group-hover:bg-brand group-hover:text-slate-900 transition-colors">
+                        <i class="fa-solid fa-user-ninja"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Private Training</h4>
+                    <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+                        Fokus 1-on-1 untuk memperbaiki teknik dasar, dribbling, shooting, dan fisik secara intensif.
+                    </p>
+                    <ul class="space-y-2 mb-8 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Jadwal Fleksibel
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Evaluasi Video
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Menu Latihan Khusus
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/6282287301542?text=Info%20Private%20Training"
+                        class="block w-full py-3 text-center border border-slate-600 rounded-lg hover:bg-brand hover:border-brand hover:text-slate-900 font-semibold transition-all">Pilih
+                        Paket</a>
+                </div>
+
+                <!-- Card 2 (Featured) -->
+                <div
+                    class="glass-card p-8 rounded-2xl border-brand/50 relative transform md:-translate-y-4 shadow-[0_0_30px_rgba(163,230,53,0.1)]">
+                    <div
+                        class="absolute top-0 right-0 bg-brand text-slate-900 text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">
+                        POPULER</div>
+                    <div
+                        class="w-14 h-14 bg-brand text-slate-900 rounded-xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Team Coaching</h4>
+                    <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+                        Paket pelatihan untuk tim sekolah, kampus, atau umum. Fokus pada taktik, rotasi, dan set-piece.
+                    </p>
+                    <ul class="space-y-2 mb-8 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Strategi Permainan
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Latihan Fisik Tim
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Persiapan Turnamen
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/6282287301542?text=Info%20Team%20Coaching"
+                        class="block w-full py-3 text-center bg-brand text-slate-900 rounded-lg hover:bg-brand-light font-bold transition-all shadow-lg">Hubungi
+                        Kami</a>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="glass-card p-8 rounded-2xl hover:border-brand/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center text-brand text-2xl mb-6 group-hover:bg-brand group-hover:text-slate-900 transition-colors">
+                        <i class="fa-solid fa-child-reaching"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Kids Academy</h4>
+                    <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+                        Pembinaan usia dini (U-10 s/d U-16). Membangun fundamental yang kuat dengan cara yang
+                        menyenangkan.
+                    </p>
+                    <ul class="space-y-2 mb-8 text-sm text-slate-300">
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Fundamental Skill
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Character Building
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 bg-brand rounded-full"></div> Fun Games
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/6282287301542?text=Info%20Kids%20Academy"
+                        class="block w-full py-3 text-center border border-slate-600 rounded-lg hover:bg-brand hover:border-brand hover:text-slate-900 font-semibold transition-all">Pilih
+                        Paket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-slate-950">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h2 class="text-brand font-bold tracking-wider uppercase mb-2">Kenapa Kami</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6">Mencetak Pemain Cerdas & Berkualitas</h3>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-brand">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Smart Futsal</h4>
+                                <p class="text-slate-400 text-sm">Kami mengajarkan cara bermain cerdas, pengambilan
+                                    keputusan cepat, dan visi bermain.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-brand">
+                                <i class="fa-solid fa-stopwatch"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Disiplin Tinggi</h4>
+                                <p class="text-slate-400 text-sm">Menanamkan nilai disiplin waktu dan latihan sebagai
+                                    kunci kesuksesan atlet.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center text-brand">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Lokasi Fleksibel</h4>
+                                <p class="text-slate-400 text-sm">Siap melatih di lapangan futsal terdekat dengan lokasi
+                                    Anda di area Pekanbaru.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-brand to-blue-500 rounded-2xl transform rotate-3 opacity-20 blur-lg">
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1972&auto=format&fit=crop"
+                        alt="Futsal Action" class="relative rounded-2xl shadow-2xl border border-slate-800 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-brand/10"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-white">Siap Menjadi Juara?</h2>
+            <p class="text-slate-300 text-lg mb-10 max-w-2xl mx-auto">
+                Jangan tunda potensi Anda. Konsultasikan kebutuhan latihan Anda sekarang juga. Jadwal terbatas!
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="https://wa.me/6282287301542?text=Halo,%20saya%20ingin%20bertanya%20tentang%20jasa%20pelatih%20futsal"
+                    class="bg-[#25D366] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#20bd5a] transition-all transform hover:scale-105 shadow-lg flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> Chat WhatsApp
+                </a>
+                <a href="tel:+6282287301542"
+                    class="bg-slate-800 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-700 transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Hubungi Telepon
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-900 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-bold tracking-tighter flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-futbol text-brand"></i>
+                        <span>Futsal<span class="text-brand">Pku</span></span>
+                    </a>
+                    <p class="text-slate-500 max-w-sm">
+                        Partner terbaik untuk pengembangan karir futsal Anda di Pekanbaru. Latihan profesional, hasil
+                        maksimal.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Menu</h4>
+                    <ul class="space-y-2 text-slate-500">
+                        <li><a href="#home" class="hover:text-brand transition-colors">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-brand transition-colors">Tentang</a></li>
+                        <li><a href="#services" class="hover:text-brand transition-colors">Program</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-slate-500">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand"></i>
+                            Pekanbaru, Riau</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brand"></i>
+                            info@futsalpku.com</li>
+                        <li class="flex items-center gap-2"><i class="fa-brands fa-instagram text-brand"></i>
+                            @futsalpku_coach</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-900 pt-8 text-center text-slate-600 text-sm">
+                &copy; 2024 Jasa Pelatih Futsal Pekanbaru. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282287301542?text=Halo%20Coach%20Azi,%20saya%20ingin%20bertanya%20tentang%20jasa%20pelatih%20futsal"
+        target="_blank" class="floating-whatsapp" aria-label="Chat WhatsApp dengan Azi Zuriani">
+        <div class="tooltip">Chat dengan Azi Zuriani</div>
+        <div
+            class="w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:shadow-[0_6px_30px_rgba(37,211,102,0.6)]">
+            <i class="fa-brands fa-whatsapp text-white text-3xl"></i>
+        </div>
+    </a>
+
+</body>
+
+</html>
